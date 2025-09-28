@@ -1,0 +1,41 @@
+# --- Unity generated caches (never commit) ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Ss]ysInfo.txt
+[Aa]ssets/[Ss]treamingAssets/aa/
+ServerData/
+
+# Addressables build artifacts
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.hash
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/link.xml
+
+# IDE / tooling
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Unity packages cache (keep Packages/ itself)
+Packages/*/package-cache/
